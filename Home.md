@@ -7,10 +7,11 @@ You can use the navigate bar on the right to find the page you're looking for.
 
   * [User Research](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space.wiki.git)
 
-
-* Design
   * [Opportunities & Requirements](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Opportunities-&-Requirement)
 
+
+* Design
+ 
   * [Initial Sketch](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Initial-Sketch)
 
   * [Workflow Model](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Workflow-Model)
