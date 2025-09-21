@@ -1,5 +1,5 @@
 # Welcome to Our Wiki!
-You can use the links below to jump onto the page you're looking for.
+You can use the navigate bar on the right to find the page you're looking for.
 
 ## Section Links:
 * Research
