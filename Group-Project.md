@@ -1,4 +1,4 @@
-# Welcome to our wiki!
+# Welcome to Our Wiki!
 You can use the links below to jump onto the page you're looking for.
 
 ## Section Links:
