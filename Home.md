@@ -5,7 +5,7 @@ You can use the navigate bar on the right to find the page you're looking for.
 * Research
   * [Literature Review](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Literature-Review)
 
-  * [User Research](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space.wiki.git)
+  * [User Research](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/User-Research)
 
   * [Opportunities & Requirements](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Opportunities-&-Requirement)
 
