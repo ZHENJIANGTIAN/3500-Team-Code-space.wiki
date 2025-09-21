@@ -8,7 +8,7 @@ You can use the navigate bar on the right to find the page you're looking for.
 * Design
   * [Opportunities & Requirements](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Opportunities-&-Requirement)
   * [Initial Sketch](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Initial-Sketch)
-  * [Profile](Profile)
+  * [Low-fidelity-Prototypes](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Low%E2%80%90fidelity-Prototypes)
 * Interactive Design
   * [Game Screens](Game-Screens)
   * [Game Area](Game-Areas)
