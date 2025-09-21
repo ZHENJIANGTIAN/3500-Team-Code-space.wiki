@@ -3,7 +3,7 @@ You can use the links below to jump onto the page you're looking for.
 
 ## Section Links:
 * Research
-  * [Entity Component System (ECS)](Entity-Component-System-(ECS))
+  * [Literature Review]
   * [Entities](Entities)
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
