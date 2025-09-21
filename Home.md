@@ -3,7 +3,7 @@ You can use the links below to jump onto the page you're looking for.
 
 ## Section Links:
 * Research
-  * [Literature Review] (https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Literature-Review)
+  * [Literature Review] (Literature-Review)
   * [Entities](Entities)
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
