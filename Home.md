@@ -18,7 +18,7 @@ You can use the navigate bar on the right to find the page you're looking for.
   * [User Scenario](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/User-Scenario)
 
 * Interactive Design
-  * [Musense(Current-Product)](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Musense-(Current-Product))
+  * [Musense (Current-Product)](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Musense-(Current-Product))
 
 * References
   * [References](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/References)
