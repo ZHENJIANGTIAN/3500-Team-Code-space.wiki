@@ -4,7 +4,7 @@ You can use the navigate bar on the right to find the page you're looking for.
 ## Section Links:
 * Research
   * [Literature-Review](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Literature-Review)
-  * [Entities](Entities)
+  * [User Research] (https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/User-Research)
   * [Components](Components)
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
