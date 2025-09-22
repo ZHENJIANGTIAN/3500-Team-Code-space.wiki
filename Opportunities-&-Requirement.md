@@ -25,5 +25,10 @@ The paper emphasises that these two aspects are interwoven (not mutually exclusi
 * Adaptable product: Our product aims to be used on a wearable for more accessibility and convenience at concerts.
 * Fairness and equality: Ensuring the product is designed with no bias or disparity.
 
+## User Pain Points & Design Opportunities Matrix
+
+<img width="734" height="554" alt="Screenshot 2025-09-22 at 1 02 34 PM" src="https://github.com/user-attachments/assets/96c864b5-3b2d-4667-b788-7263f7c00f1c" />
+
+
  
  
