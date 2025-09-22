@@ -2,7 +2,7 @@
 
 ### Participant Demographics
 
-<img width="700" height="500" alt="Screenshot 2025-09-22 at 12 47 45 PM" src="https://github.com/user-attachments/assets/ebb8bca1-99cc-4c50-a3e3-7bfce8a6ffcc" />
+<img width="800" height="500" alt="Screenshot 2025-09-22 at 12 47 45 PM" src="https://github.com/user-attachments/assets/ebb8bca1-99cc-4c50-a3e3-7bfce8a6ffcc" />
 
 ### Current Challenges in Concert Settings
 
@@ -15,6 +15,23 @@
 ### Attitudes Towards Wearable Devices
 
 <img width="648" height="659" alt="Screenshot 2025-09-22 at 12 53 05 PM" src="https://github.com/user-attachments/assets/e8f3f435-3c33-43cc-8fcd-57a1372afdaa" />
+
+### Desired Features of a Smart Bracelet
+
+<img width="797" height="425" alt="Screenshot 2025-09-22 at 12 54 54 PM" src="https://github.com/user-attachments/assets/824994b1-68c6-497d-9ee5-8b42aa9df992" />
+
+
+### Social Interaction Preferences
+
+<img width="942" height="473" alt="Screenshot 2025-09-22 at 12 55 17 PM" src="https://github.com/user-attachments/assets/3ef96efc-d0ee-4cea-bdc2-7f336ee7e210" />
+
+### Enhancing Immersion
+
+<img width="911" height="450" alt="Screenshot 2025-09-22 at 12 55 54 PM" src="https://github.com/user-attachments/assets/eca62b92-b06c-41b3-af4d-ff19efd0a05a" />
+
+### Payment Willingness and Accessibility
+
+<img width="993" height="504" alt="Screenshot 2025-09-22 at 12 56 24 PM" src="https://github.com/user-attachments/assets/db17a6de-c664-45c8-adc4-0382b0821c03" />
 
 
 ## Observation
