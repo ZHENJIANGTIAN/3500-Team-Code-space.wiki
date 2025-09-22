@@ -1,1 +1,5 @@
-1
+Mia is a 22-year-old university student who enjoys live music. This time she went alone to see her favorite band because none of her friends were free. She felt excited but a little worried that she might feel lonely.
+At the concert, many people were holding up their phones to record, which often blocked her view. Mia was glad that her smart wristband did not disturb others. It gave her feedback directly on her wrist, so she could focus on the stage without lifting a phone above the crowd.
+As the music played, the wristband vibrated with the beat and changed colors with the rhythm. During the chorus, short lyrics appeared on the small display. This helped Mia sing along and feel more connected with the performance.
+During the break, Mia turned on the social mode of the wristband. She soon received a signal that another audience member, Anna, had an 85% match with her. The system showed that Anna had attended several of the same artist’s concerts in the past. Their wristbands flashed in sync, and they waved at each other. Soon they started talking and decided to enjoy the rest of the show together.
+At the end of the concert, Mia said she felt more engaged than ever. The wristband gave her an immersive experience without blocking anyone’s view, and the social mode helped her make a new friend who shared the same passion for music.
