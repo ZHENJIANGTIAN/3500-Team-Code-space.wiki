@@ -2,7 +2,7 @@
 
 ### Participant Demographics
 
-<img width="1000" height="575" alt="Screenshot 2025-09-22 at 12 47 45 PM" src="https://github.com/user-attachments/assets/ebb8bca1-99cc-4c50-a3e3-7bfce8a6ffcc" />
+<img width="600" height="300" alt="Screenshot 2025-09-22 at 12 47 45 PM" src="https://github.com/user-attachments/assets/ebb8bca1-99cc-4c50-a3e3-7bfce8a6ffcc" />
 
 ### Current Challenges in Concert Settings
 
