@@ -2,6 +2,7 @@
 ## Why wearable?
 
 1. Wearables increase engagement, enjoyment, and emotional response
+
 In their first experiment (with a duo of electronic music performers + audience wearing armband-based MHWA vs. a control), participants reported higher clarity of the performers’ actions and better understanding of musical expression when using the wearables.
 Also, after wearing the wearables, many more audience members said they felt more satisfied, more involved with the performers, and that the performance was more enjoyable. For instance, from the questionnaire: “11 participants reported that they enjoyed themselves the most when wearing the MHWAs…”; “13 felt most involved with the performers when wearing them” vs. far fewer in the “no wearable” condition.
 In the second experiment with the smart mandolin and the haptic gilet, participants in the “positive group” (those who liked the vibrations) rated significantly higher enjoyment, preference, engagement, and that the vibrations “enriched the music experience” compared to those less receptive.
