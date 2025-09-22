@@ -2,7 +2,7 @@
 
 <img width="710" height="478" alt="Screenshot 2025-09-22 at 1 04 13 PM" src="https://github.com/user-attachments/assets/1b379b69-bfc4-42dc-bbcc-787743149405" />
 
-## Targets
+## Goals
 
 
 ### Performance Experience & Immersion
