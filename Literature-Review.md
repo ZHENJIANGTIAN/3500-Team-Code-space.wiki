@@ -38,6 +38,6 @@ The paper emphasises that these two aspects are interwoven (not mutually exclusi
 
 <img width="871" height="564" alt="Screenshot 2025-09-22 at 12 28 35 PM" src="https://github.com/user-attachments/assets/8f212303-04ef-4238-b768-70c177f3a68a" />
 <img width="871" height="564" alt="Screenshot 2025-09-22 at 12 34 11 PM" src="https://github.com/user-attachments/assets/447a33fc-9eb7-4d5d-b6c9-eadd4cde2cf1" />
-<img width="871" height="564" alt="Screenshot 2025-09-22 at 12 35 10 PM" src="https://github.com/user-attachments/assets/f455b48b-a7ca-4d7a-b818-904bf4f790ed" />
+<img width="873" height="481" alt="Screenshot 2025-09-22 at 12 37 29 PM" src="https://github.com/user-attachments/assets/ce1ab4fb-b3e2-4357-993a-26859fb79a47" />
 
 
