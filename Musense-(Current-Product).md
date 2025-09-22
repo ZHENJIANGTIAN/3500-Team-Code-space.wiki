@@ -13,7 +13,7 @@ It includes:
 * Integration with instruments for performance and memory testing.
 * Direct deployment tools to run and debug apps on an actual Apple Watch.
 
-## Functionality
+## Functionalities
 
 ### Real time Lyrics Subtitle Feature
 
