@@ -2,7 +2,9 @@
 
 ### Participant Demographics
 
-<img width="800" height="500" alt="Screenshot 2025-09-22 at 12 47 45 PM" src="https://github.com/user-attachments/assets/ebb8bca1-99cc-4c50-a3e3-7bfce8a6ffcc" />
+<img width="1000" height="500" alt="Screenshot 2025-09-22 at 12 47 45 PM" src="https://github.com/user-attachments/assets/ebb8bca1-99cc-4c50-a3e3-7bfce8a6ffcc" />
+
+A total of 43 respondents completed the survey. The majority were female (69.8%), and the dominant age cohorts were 18–22 years (30.2%) and 23–27 years (37.2%), indicating that the sample represents a young and highly engaged concert-going population. In terms of attendance frequency, more than 58% reported attending concerts at least twice a year, suggesting that participants were experienced audiences with relevant knowledge of concert contexts.
 
 ### Current Challenges in Concert Settings
 
