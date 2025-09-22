@@ -5,7 +5,7 @@
 In our early sketches, we maintained a dual interface (mobile app + wearable). This arrangement was primarily driven by considerations for prototype development and operational convenience, allowing us to test more quickly. For example, users could select to enable "colour change" mode in the app, after which the actual interaction and display would occur on the wearable.
 After collecting user research and survey data, we discovered that using phones at concert venues presents obvious inconveniences (blocking views, poor signal, insufficient battery, etc.), while respondents showed high interest and acceptance of wearable devices. Therefore, during our first lo-fi prototype, we began adjusting to a "wearable-led + app support" approach: all immediate interactions (such as gesture-triggered color changes, lyric subtitle display, and live social prompts) were executed on the wearable, while the mobile app served as an auxiliary device to align with mainstream daily usage habits.
 
-## Prototype at Early Stage
+## Refined Prototype
 
 <img width="853" height="628" alt="Screenshot 2025-09-22 at 1 09 42 PM" src="https://github.com/user-attachments/assets/12d588f9-7809-4e29-9336-2ca762190f66" />
 
