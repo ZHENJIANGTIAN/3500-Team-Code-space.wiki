@@ -1,6 +1,6 @@
 ## Workflow Diagram
 
-<img width="500" height="350" alt="Picture 1" src="https://github.com/user-attachments/assets/ae6a42f1-2557-45af-aaa4-40593b5caf00" />
+<img width="700" height="350" alt="Picture 1" src="https://github.com/user-attachments/assets/ae6a42f1-2557-45af-aaa4-40593b5caf00" />
 
 
 The workflow illustrates how concert attendees can engage with different interactive features during an event. It begins with the option to view lyrics while a song is playing, where users can click the “lyrics subtitle” button. If they are curious about whether the concert is worth watching, they can open the playlist, and if they wish to see the lyrics for a specific song, they can simply click on that track. Another branch of the workflow focuses on audience participation, where users can choose to add their presence to the collective experience by clicking a “wave” button. If they decide to wave their hand with a wearable device, the system captures the intensity of the motion such as gentle, moderate, or intense. Then the system translates the intensity into a synchronized visual effect across the venue, amplifying the sense of shared energy. Finally, the workflow supports social interaction, offering attendees the chance to make friends by clicking the “social match” button. If the user proceeds to a Bluetooth-based connection, their device will scan for others on the same frequency to initiate a match. If a connection cannot be established, they are prompted to try again. 
