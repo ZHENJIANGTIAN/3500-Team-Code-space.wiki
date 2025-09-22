@@ -30,6 +30,14 @@ From 'Emotional Enhancement Techniques in Online Music Concerts by Presenting Fo
 
 ### Social mode
 
-From 'Going Alone' by, Marshall, H., Johnson, the study found that many solo attendees not only wish to see their favorite artists or shows on their own but also value building connections with others on-site. Their motivations for attending alone include not wanting to miss a beloved artist’s performance even if friends are unavailable, as well as seeking a freer and more authentic immersion in the musical experience, these motivations do not conflict with their social needs. 
+From 'Going Alone' by Marshall, H., Johnson, the study found that many solo attendees not only wish to see their favourite artists or shows on their own but also value building connections with others on-site. Their motivations for attending alone include not wanting to miss a beloved artist’s performance even if friends are unavailable, as well as seeking a freer and more authentic immersion in the musical experience; these motivations do not conflict with their social needs. 
 They often strike up conversations with strangers while queuing, near the rail, or in standing areas, with brief exchanges sometimes developing into watching the show together or even long-term friendships. Some establish connections through online fan or event groups before the show and then turn those online acquaintances into real-life social contacts at the event. Solo attendees also tend to stand (rather than sit) to blend more easily into the crowd, arrive earlier to meet others, and proactively initiate conversations. 
-The paper emphasizes that these two aspects are interwoven (not mutually exclusive). Attending alone helps them avoid the “constraints” of going with familiar companions (such as accommodating friends’ preferences or behaviors), while also creating opportunities to bond with like-minded strangers and form new social networks. It further suggests that event organizers could better serve this audience by establishing online communities or matchmaking mechanisms tailored for solo attendees.
+The paper emphasises that these two aspects are interwoven (not mutually exclusive). Attending alone helps them avoid the “constraints” of going with familiar companions (such as accommodating friends’ preferences or behaviours), while also creating opportunities to bond with like-minded strangers and form new social networks. It further suggests that event organisers could better serve this audience by establishing online communities or matchmaking mechanisms tailored for solo attendees.
+
+### Evaluating Existing Solution 
+
+<img width="871" height="564" alt="Screenshot 2025-09-22 at 12 28 35 PM" src="https://github.com/user-attachments/assets/8f212303-04ef-4238-b768-70c177f3a68a" />
+<img width="871" height="564" alt="Screenshot 2025-09-22 at 12 34 11 PM" src="https://github.com/user-attachments/assets/447a33fc-9eb7-4d5d-b6c9-eadd4cde2cf1" />
+<img width="871" height="564" alt="Screenshot 2025-09-22 at 12 35 10 PM" src="https://github.com/user-attachments/assets/f455b48b-a7ca-4d7a-b818-904bf4f790ed" />
+
+
