@@ -12,7 +12,7 @@ You can use the navigate bar on the right to find the page you're looking for.
 
 * Design
  
-  * [Initial Plan](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Initial-Sketch)
+  * [Initial Plan](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Initial-Plan)
 
   * [Workflow Model](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Workflow-Model)
 
