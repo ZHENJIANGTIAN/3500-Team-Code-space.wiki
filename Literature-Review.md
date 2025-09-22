@@ -17,23 +17,18 @@ The architecture/setup of MHWAs is specifically designed to track gestures (espe
 
 ## Design opportunities
 
-1. Lyrics subtitles
+### Lyrics subtitles
 
-Cipriano, R. (2017). Interactive Concert Programs for Live Performances: A Presentation Software Integrating Slideshow and Hypertext Concepts. Proceedings of the 28th ACM Conference on Hypertext and Social Media, 285–294. https://doi.org/10.1145/3078714.3078743
+In 'Interactive Concert Programs for Live Performances' by Cipriano, R., it proposes the use of ICP, a mobile digital information software that combines the features of slideshow applications and hypertext, to overcome the problem of printed booklets used in traditional concerts and live performances being unable to synchronize with the ongoing program. 
 
-This paper proposes the use of ICP, a mobile digital information software that combines the features of slideshow applications and hypertext, to overcome the problem of printed booklets used in traditional concerts and live performances being unable to synchronize with the ongoing program. 
+In 'Adaptive Subtitles' by Gorman, B.M., it presents Adaptive Subtitles, a system that lets viewers personalise captions in real time by selecting which speakers are subtitled. The study shows that adaptive control can reduce distraction and improve focus, but also introduces cognitive effort, suggesting design opportunities for granular control and context-based onboarding.
 
-Gorman, B. M., Crabb, M., & Armstrong, M. (2021). Adaptive Subtitles: Preferences and Trade-Offs in Real-Time Media Adaption. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–11.[ https://doi.org/10.1145/3411764.3445509](https://doi.org/10.1145/3411764.3445509)
-
-This paper presents Adaptive Subtitles, a system that lets viewers personalise captions in real time by selecting which speakers are subtitled. The study shows that adaptive control can reduce distraction and improve focus, but also introduces cognitive effort, suggesting design opportunities for granular control and context-based onboarding.
-
-2. Colour change + handwave
+### Colour change + handwave
 
 This paper proposes a light stick-type device that changes the audience's own light stick swinging motion and their perception of it by adding a force stimulus to the audience's light stick swinging motion. Experimental results suggest that the proposed device promoted the user's light stick swinging behavior and enhanced emotion. Results also suggested that presenting force stimuli in accordance with musical rhythms could be useful for presenting the presence of other people.
 
 
-3. Social mode
-
+### Social mode
 
 The study found that many solo attendees not only wish to see their favorite artists or shows on their own but also value building connections with others on-site. Their motivations for attending alone include not wanting to miss a beloved artist’s performance even if friends are unavailable, as well as seeking a freer and more authentic immersion in the musical experience, these motivations do not conflict with their social needs. 
 They often strike up conversations with strangers while queuing, near the rail, or in standing areas, with brief exchanges sometimes developing into watching the show together or even long-term friendships. Some establish connections through online fan or event groups before the show and then turn those online acquaintances into real-life social contacts at the event. Solo attendees also tend to stand (rather than sit) to blend more easily into the crowd, arrive earlier to meet others, and proactively initiate conversations. 
