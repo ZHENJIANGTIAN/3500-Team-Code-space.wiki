@@ -1,12 +1,3 @@
-## Observation
-
-From the primary data, all the participants find music deeply meaningful. Across responses, participants consistently describe music as a tool for emotional regulation which contains its ability to focus, relax, release stress, or resonate with a particular mood. Live performances stand out as especially impactful, not only because of the sound itself but because of the shared energy and authenticity they create between performers and audiences. Participants tend to prefer the rawness and unpredictability of live music than studio recording. Social aspects matter too since some users prefer concerts with close friends who share their music taste, while others embrace going alone but remain open to connection through shared crowd energy. Interestingly, there is also openness to new formats such as virtual or in-game concerts, which broaden access while still stirring collective emotions. This observation suggests that the participants' needs revolve around emotional resonance, authenticity, and opportunities for shared experience.
-
-## Affinity Diagram
-
-<img width="520" height="421" alt="Screenshot 2025-09-22 at 12 41 15 PM" src="https://github.com/user-attachments/assets/67563e54-91cd-491b-99de-0bc573783964" />
-
-
 ## Design opportunities
 
 ### Lyrics subtitles
