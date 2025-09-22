@@ -5,7 +5,7 @@
 
 ## Coding
 
-To develop an app for Apple Watch, the main tool you use is Xcode, Apple’s official integrated development environment (IDE). Xcode provides everything needed to design, code, test, and deploy watchOS apps. 
+To develop an app for Apple Watch, the main tool we use is Xcode, Apple’s official integrated development environment (IDE). Xcode provides everything needed to design, code, test, and deploy watchOS apps. 
 It includes:
 
 * Interface Builder for creating the app’s UI (watch faces, notifications, complications, etc.).
