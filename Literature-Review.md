@@ -25,7 +25,7 @@ In 'Adaptive Subtitles' by Gorman, B.M., it presents Adaptive Subtitles, a syste
 
 ### Colour change + handwave
 
-This paper proposes a light stick-type device that changes the audience's own light stick swinging motion and their perception of it by adding a force stimulus to the audience's light stick swinging motion. Experimental results suggest that the proposed device promoted the user's light stick swinging behavior and enhanced emotion. Results also suggested that presenting force stimuli in accordance with musical rhythms could be useful for presenting the presence of other people.
+From 'Emotional Enhancement Techniques in Online Music Concerts by Presenting Force Stimuli from Light Sticks', this paper proposes a light stick-type device that changes the audience's own light stick swinging motion and their perception of it by adding a force stimulus to the audience's light stick swinging motion. Experimental results suggest that the proposed device promoted the user's light stick swinging behavior and enhanced emotion. Results also suggested that presenting force stimuli in accordance with musical rhythms could be useful for presenting the presence of other people.
 
 
 ### Social mode
