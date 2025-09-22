@@ -31,6 +31,7 @@ This multi-level function allows users to customise their experience while maint
 
 To solve the significant research finding about concert participation isolation, this function makes meaningful social connections by matching technology. Users can activate Bluetooth-based functions to find other participants with all music preferences. When a potential match is identified, both devices provide initial feedback and visual cues, followed by optional social information exchange. This function adds more interaction between different concert participants.
 
-Technical Implementation & User Experience
-The system uses simple and straightforward logic for users to ensure they can choose the right function when they are in a noisy environment. All interactions are based on watchOSand rely on the Bluetooth technology.
+### Technical Implementation & User Experience
+
+The system uses simple and straightforward logic for users to ensure they can choose the right function when they are in a noisy environment. All interactions are based on watchOS and rely on Bluetooth technology.
 
