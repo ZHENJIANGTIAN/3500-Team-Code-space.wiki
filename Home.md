@@ -29,7 +29,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Ethical Consideration](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Ethical-Consideration)
 
 * User Testing
-  * [User Testing Feedback]
+  * [User Testing Feedback](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/User-Testing-Feedback)
 
 * References
 
