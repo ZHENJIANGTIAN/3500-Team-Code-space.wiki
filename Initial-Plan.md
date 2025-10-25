@@ -5,7 +5,7 @@
 ## Goals
 
 
-### Performance Experience & Immersion
+### Performance Experience
 
 To address the issue of users frequently having their view obstructed by phones or other audience members during performances, we decided to introduce a wearable device in our design. To enhance users' overall immersive experience, we decided to add colour (light) effect feedback triggered by gestures.
 
