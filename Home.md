@@ -28,7 +28,15 @@ You can use the navigation bar on the right to find the page you're looking for.
 
   * [Ethical Consideration](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Ethical-Consideration)
 
+* Promotion Artefacts
+
+  * [Posters](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Posters)
+
+  * [Flyers] (https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Flyers)
+
+
 * User Testing
+
   * [User Testing Feedback](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/User-Testing-Feedback)
 
 * References
