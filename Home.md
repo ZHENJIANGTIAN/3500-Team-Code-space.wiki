@@ -32,7 +32,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 
   * [Posters](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Posters)
 
-  * [Flyers] (https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Flyers)
+  * [Flyers](https://github.com/ZHENJIANGTIAN/3500-Team-Code-space/wiki/Flyers)
 
 
 * User Testing
